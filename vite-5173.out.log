@@ -1,0 +1,16 @@
+
+> vite-react-typescript-starter@0.0.0 dev
+> vite --host 127.0.0.1 --port 5173 --strictPort
+
+
+  [32m[1mVITE[22m v5.4.8[39m  [2mready in [0m[1m414[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m١١:٢١:٠١ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/admin/pages/AdminDashboard.tsx, /src/index.css[22m
+[2m١١:٢٧:٥٧ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css, /src/admin/pages/ServicesPage.tsx, /src/admin/pages/UsersPage.tsx, /src/admin/pages/AdminDashboard.tsx, /src/admin/pages/ContactFormsPage.tsx, /src/admin/pages/AdminLoginPage.tsx, /src/components/NotificationCenter.tsx, /src/admin/pages/AppointmentsPage.tsx, /src/admin/components/AdminLayout.tsx[22m
+[2m١١:٣١:٣٥ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m١١:٣٥:٥٧ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Contact.tsx, /src/index.css[22m
+[2m١١:٣٦:٤٠ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Services.tsx, /src/index.css[22m
+[2m١١:٣٦:٥٩ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+[2m١١:٣٧:٢٤ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css[22m
+[2m١١:٣٧:٢٤ ص[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Services.tsx, /src/index.css[22m

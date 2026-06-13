@@ -1,0 +1,637 @@
+
+> medical-center-backend@1.0.0 dev
+> tsx watch src/index.ts
+
+prisma:info Starting a postgresql pool with 17 connections.
+[32minfo[39m: Database connected successfully {"timestamp":"2026-06-11 11:09:42"}
+[32minfo[39m: Server running on port 3000 in development mode {"timestamp":"2026-06-11 11:09:42"}
+🚀 Server ready at http://localhost:3000
+📚 API Documentation at http://localhost:3000/api-docs
+[32minfo[39m: [GET] /health - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:10:06"}
+GET /health 200 82 - 44.244 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:10:49"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 200ms {"timestamp":"2026-06-11 11:10:49"}
+POST /api/auth/login 200 433 - 201.364 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:11:21"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 154ms {"timestamp":"2026-06-11 11:11:21"}
+POST /api/auth/login 200 433 - 155.428 ms
+[33mwarn[39m: Not found: [GET] / {"timestamp":"2026-06-11 11:12:34"}
+[32minfo[39m: [GET] / - Status: 404 - Duration: 2ms {"timestamp":"2026-06-11 11:12:34"}
+GET / 404 63 - 2.959 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:12:53"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 154ms {"timestamp":"2026-06-11 11:12:53"}
+POST /api/auth/login 200 433 - 155.728 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 15ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/appointments/statistics 200 51 - 17.166 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 109ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/contact/statistics 200 37 - 110.745 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/contact/statistics 304 - - 4.283 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 119ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/users?page=1&limit=100 200 1296 - 120.362 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 117ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/services?page=1&limit=100 200 3545 - 118.806 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/users?page=1&limit=100 304 - - 8.374 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 124ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/appointments/statistics 304 - - 125.376 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 9ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/services?page=1&limit=100 304 - - 10.555 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 11ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/appointments/upcoming?days=7 200 1127 - 12.322 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:12:54"}
+GET /api/appointments/upcoming?days=7 304 - - 5.406 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 126ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/appointments/statistics 304 - - 134.825 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/appointments/statistics 304 - - 4.006 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 187ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/contact/statistics 304 - - 189.521 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 198ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/users?page=1&limit=100 304 - - 200.057 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/contact/statistics 304 - - 8.233 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 200ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/services?page=1&limit=100 304 - - 201.218 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/users?page=1&limit=100 304 - - 8.702 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/services?page=1&limit=100 304 - - 8.329 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/appointments/upcoming?days=7 304 - - 9.240 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:17:56"}
+GET /api/appointments/upcoming?days=7 304 - - 5.420 ms
+[33mwarn[39m: [POST] /api/auth/login - 401: Invalid email or password {"timestamp":"2026-06-11 11:18:18"}
+[32minfo[39m: [POST] /api/auth/login - Status: 401 - Duration: 129ms {"timestamp":"2026-06-11 11:18:18"}
+POST /api/auth/login 401 414 - 130.074 ms
+[33mwarn[39m: [POST] /api/auth/login - 401: Invalid email or password {"timestamp":"2026-06-11 11:18:27"}
+[32minfo[39m: [POST] /api/auth/login - Status: 401 - Duration: 141ms {"timestamp":"2026-06-11 11:18:27"}
+POST /api/auth/login 401 414 - 142.198 ms
+[33mwarn[39m: [POST] /api/auth/login - 401: Invalid email or password {"timestamp":"2026-06-11 11:18:31"}
+[32minfo[39m: [POST] /api/auth/login - Status: 401 - Duration: 221ms {"timestamp":"2026-06-11 11:18:31"}
+POST /api/auth/login 401 414 - 222.008 ms
+[33mwarn[39m: [POST] /api/auth/login - 401: Invalid email or password {"timestamp":"2026-06-11 11:18:34"}
+[32minfo[39m: [POST] /api/auth/login - Status: 401 - Duration: 160ms {"timestamp":"2026-06-11 11:18:34"}
+POST /api/auth/login 401 414 - 160.993 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:18:54"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 142ms {"timestamp":"2026-06-11 11:18:54"}
+POST /api/auth/login 200 433 - 142.752 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/appointments/statistics 304 - - 5.683 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/users?page=1&limit=100 304 - - 5.298 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/contact/statistics 304 - - 8.373 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/services?page=1&limit=100 304 - - 8.058 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/appointments/statistics 304 - - 7.668 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/contact/statistics 304 - - 5.394 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 9ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/users?page=1&limit=100 304 - - 9.668 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/services?page=1&limit=100 304 - - 8.382 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 9ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/appointments/upcoming?days=7 304 - - 10.080 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:18:54"}
+GET /api/appointments/upcoming?days=7 304 - - 4.529 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:20:13"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 247ms {"timestamp":"2026-06-11 11:20:13"}
+POST /api/auth/login 200 433 - 247.594 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:20:13"}
+GET /api/appointments/upcoming?days=7 200 1127 - 31.682 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:20:14"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 166ms {"timestamp":"2026-06-11 11:20:14"}
+POST /api/auth/login 200 433 - 166.763 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:20:14"}
+GET /api/appointments/statistics 200 51 - 5.177 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:20:15"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 171ms {"timestamp":"2026-06-11 11:20:15"}
+POST /api/auth/login 200 433 - 171.760 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:20:15"}
+GET /api/users?page=1&limit=2 200 483 - 4.986 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:20:35"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 401ms {"timestamp":"2026-06-11 11:20:35"}
+POST /api/auth/login 200 433 - 402.659 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 14ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/appointments/statistics 200 51 - 15.935 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 17ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/users?page=1&limit=100 200 1296 - 18.509 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 16ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/contact/statistics 200 37 - 17.442 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/services?page=1&limit=100 200 3545 - 14.336 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/appointments/statistics 304 - - 13.599 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 11ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/users?page=1&limit=100 304 - - 12.708 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/contact/statistics 304 - - 13.907 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 11ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/services?page=1&limit=100 304 - - 12.322 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/appointments/upcoming?days=7 200 1127 - 8.495 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:20:35"}
+GET /api/appointments/upcoming?days=7 304 - - 8.918 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:20:51"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 525ms {"timestamp":"2026-06-11 11:20:51"}
+POST /api/auth/login 200 433 - 527.142 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 11ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/appointments/statistics 304 - - 12.537 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/contact/statistics 304 - - 14.105 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 14ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/users?page=1&limit=100 304 - - 15.839 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 15ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/services?page=1&limit=100 304 - - 17.066 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/appointments/statistics 304 - - 15.280 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 14ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/contact/statistics 304 - - 16.027 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 16ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/users?page=1&limit=100 304 - - 17.659 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 17ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/services?page=1&limit=100 304 - - 18.991 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 10ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/appointments/upcoming?days=7 304 - - 12.939 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:20:51"}
+GET /api/appointments/upcoming?days=7 304 - - 9.138 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/appointments/statistics 304 - - 34.818 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 30ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/services?page=1&limit=100 304 - - 32.113 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 37ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/contact/statistics 304 - - 38.225 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 37ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/users?page=1&limit=100 304 - - 38.034 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/appointments/statistics 304 - - 6.300 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/services?page=1&limit=100 304 - - 6.902 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/contact/statistics 304 - - 8.738 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/users?page=1&limit=100 304 - - 9.710 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/appointments/upcoming?days=7 304 - - 13.196 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:21:02"}
+GET /api/appointments/upcoming?days=7 304 - - 5.355 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/appointments/statistics 304 - - 13.572 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/contact/statistics 304 - - 14.288 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 17ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/users?page=1&limit=100 304 - - 19.045 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/services?page=1&limit=100 304 - - 14.736 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/appointments/statistics 304 - - 15.048 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 14ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/contact/statistics 304 - - 16.209 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/users?page=1&limit=100 304 - - 13.896 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:21:08"}
+GET /api/services?page=1&limit=100 304 - - 8.545 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:21:09"}
+GET /api/appointments/upcoming?days=7 304 - - 34.788 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:21:09"}
+GET /api/appointments/upcoming?days=7 304 - - 9.633 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:21:10"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 400ms {"timestamp":"2026-06-11 11:21:10"}
+POST /api/auth/login 200 433 - 401.992 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 10ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/appointments/statistics 304 - - 12.249 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/contact/statistics 304 - - 13.569 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 12ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/users?page=1&limit=100 304 - - 14.308 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/services?page=1&limit=100 304 - - 14.693 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 13ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/appointments/statistics 304 - - 14.506 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 16ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/contact/statistics 304 - - 19.019 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 17ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/users?page=1&limit=100 304 - - 20.216 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 17ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/services?page=1&limit=100 304 - - 18.849 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/appointments/upcoming?days=7 304 - - 9.613 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:21:10"}
+GET /api/appointments/upcoming?days=7 304 - - 7.910 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 11ms {"timestamp":"2026-06-11 11:21:12"}
+GET /api/appointments?page=1&limit=10 200 1490 - 39.196 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 9ms {"timestamp":"2026-06-11 11:21:12"}
+GET /api/appointments?page=1&limit=10 304 - - 11.217 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:21:15"}
+GET /api/users?page=1&limit=10 200 1295 - 33.977 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:21:15"}
+GET /api/users?page=1&limit=10 429 54 - 3.451 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:21:16"}
+GET /api/services?page=1&limit=10 429 54 - 28.714 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:21:17"}
+GET /api/services?page=1&limit=10 429 54 - 1.529 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:21:19"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 28.596 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:21:19"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 2.654 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:21:25"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 28.375 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:21:25"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 2.496 ms
+[32minfo[39m: [POST] /api/auth/login - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:22:08"}
+POST /api/auth/login 429 54 - 1.605 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:17"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 29.084 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:17"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 2.300 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:19"}
+GET /api/services?page=1&limit=10 429 54 - 28.461 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:19"}
+GET /api/services?page=1&limit=10 429 54 - 2.086 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:20"}
+GET /api/users?page=1&limit=10 429 54 - 29.303 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:20"}
+GET /api/users?page=1&limit=10 429 54 - 2.460 ms
+[32minfo[39m: [GET] /api/appointments - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:21"}
+GET /api/appointments?page=1&limit=10 429 54 - 28.385 ms
+[32minfo[39m: [GET] /api/appointments - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:21"}
+GET /api/appointments?page=1&limit=10 429 54 - 2.234 ms
+[32minfo[39m: [GET] /api/appointments/statistics - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/appointments/statistics 429 54 - 27.864 ms
+[32minfo[39m: [GET] /api/appointments/statistics - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/appointments/statistics 429 54 - 2.263 ms
+[32minfo[39m: [GET] /api/contact/statistics - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/contact/statistics 429 54 - 3.482 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/users?page=1&limit=100 429 54 - 1.929 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/services?page=1&limit=100 429 54 - 1.619 ms
+[32minfo[39m: [GET] /api/contact/statistics - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/contact/statistics 429 54 - 1.431 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/users?page=1&limit=100 429 54 - 2.144 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:23:22"}
+GET /api/services?page=1&limit=100 429 54 - 2.071 ms
+[32minfo[39m: [GET] /api/appointments - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:15"}
+GET /api/appointments?page=1&limit=10 429 54 - 2.831 ms
+[32minfo[39m: [GET] /api/appointments - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:15"}
+GET /api/appointments?page=1&limit=10 429 54 - 2.557 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:16"}
+GET /api/users?page=1&limit=10 429 54 - 2.240 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:16"}
+GET /api/users?page=1&limit=10 429 54 - 1.596 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:16"}
+GET /api/services?page=1&limit=10 429 54 - 28.797 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:16"}
+GET /api/services?page=1&limit=10 429 54 - 1.489 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:16"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 27.630 ms
+[32minfo[39m: [GET] /api/contact - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:16"}
+GET /api/contact?page=1&limit=10&status=PENDING 429 54 - 1.492 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:17"}
+GET /api/services?page=1&limit=10 429 54 - 27.632 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:17"}
+GET /api/services?page=1&limit=10 429 54 - 2.134 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:18"}
+GET /api/users?page=1&limit=10 429 54 - 28.109 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:18"}
+GET /api/users?page=1&limit=10 429 54 - 2.226 ms
+[32minfo[39m: [GET] /api/appointments - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:18"}
+GET /api/appointments?page=1&limit=10 429 54 - 28.367 ms
+[32minfo[39m: [GET] /api/appointments - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:18"}
+GET /api/appointments?page=1&limit=10 429 54 - 2.438 ms
+[32minfo[39m: [GET] /api/appointments/statistics - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/appointments/statistics 429 54 - 2.752 ms
+[32minfo[39m: [GET] /api/appointments/statistics - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/appointments/statistics 429 54 - 1.623 ms
+[32minfo[39m: [GET] /api/contact/statistics - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/contact/statistics 429 54 - 2.052 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/users?page=1&limit=100 429 54 - 1.598 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/services?page=1&limit=100 429 54 - 2.173 ms
+[32minfo[39m: [GET] /api/contact/statistics - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/contact/statistics 429 54 - 1.994 ms
+[32minfo[39m: [GET] /api/users - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/users?page=1&limit=100 429 54 - 2.361 ms
+[32minfo[39m: [GET] /api/services - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:19"}
+GET /api/services?page=1&limit=100 429 54 - 2.058 ms
+[32minfo[39m: [POST] /api/auth/login - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:26"}
+POST /api/auth/login 429 54 - 28.212 ms
+[32minfo[39m: [POST] /api/auth/login - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:24:40"}
+POST /api/auth/login 429 54 - 28.242 ms
+[32minfo[39m: [POST] /api/auth/login - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:24:54"}
+POST /api/auth/login 429 54 - 2.707 ms
+[32minfo[39m: [POST] /api/auth/login - Status: 429 - Duration: 1ms {"timestamp":"2026-06-11 11:25:20"}
+POST /api/auth/login 429 54 - 28.002 ms
+[32minfo[39m: [POST] /api/auth/login - Status: 429 - Duration: 0ms {"timestamp":"2026-06-11 11:25:36"}
+POST /api/auth/login 429 54 - 2.573 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:26:24"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 391ms {"timestamp":"2026-06-11 11:26:24"}
+POST /api/auth/login 200 433 - 391.380 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/appointments/statistics 200 51 - 4.846 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/appointments/statistics 304 - - 2.595 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 119ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/users?page=1&limit=100 200 1296 - 119.686 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 121ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/contact/statistics 200 37 - 122.323 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/users?page=1&limit=100 304 - - 4.440 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/contact/statistics 304 - - 4.110 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 165ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/services?page=1&limit=100 200 3545 - 165.297 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/services?page=1&limit=100 304 - - 3.156 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/appointments/upcoming?days=7 304 - - 5.945 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:26:24"}
+GET /api/appointments/upcoming?days=7 304 - - 3.091 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:26:38"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 117ms {"timestamp":"2026-06-11 11:26:38"}
+POST /api/auth/login 200 433 - 118.192 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/appointments/statistics 304 - - 5.144 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/contact/statistics 304 - - 6.904 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/services?page=1&limit=100 304 - - 6.151 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 8ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/users?page=1&limit=100 304 - - 8.604 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/contact/statistics 304 - - 4.118 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/appointments/statistics 304 - - 7.403 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/services?page=1&limit=100 304 - - 5.963 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/users?page=1&limit=100 304 - - 5.852 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/appointments/upcoming?days=7 304 - - 3.667 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:26:38"}
+GET /api/appointments/upcoming?days=7 304 - - 3.200 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:27:29"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 82ms {"timestamp":"2026-06-11 11:27:29"}
+POST /api/auth/login 200 433 - 83.157 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/appointments/statistics 304 - - 4.602 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/contact/statistics 304 - - 5.085 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/users?page=1&limit=100 304 - - 5.600 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/services?page=1&limit=100 304 - - 5.990 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/contact/statistics 304 - - 3.282 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/appointments/statistics 304 - - 5.380 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/users?page=1&limit=100 304 - - 4.514 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/services?page=1&limit=100 304 - - 4.767 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/appointments/upcoming?days=7 304 - - 4.384 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:27:41"}
+GET /api/appointments/upcoming?days=7 304 - - 2.376 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/appointments/statistics 304 - - 3.461 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/contact/statistics 304 - - 3.626 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/users?page=1&limit=100 304 - - 4.122 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/services?page=1&limit=100 304 - - 4.330 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/appointments/statistics 304 - - 3.684 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/contact/statistics 304 - - 3.399 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/users?page=1&limit=100 304 - - 3.874 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/services?page=1&limit=100 304 - - 4.723 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/appointments/upcoming?days=7 304 - - 5.584 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:27:58"}
+GET /api/appointments/upcoming?days=7 304 - - 3.339 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:28:09"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 123ms {"timestamp":"2026-06-11 11:28:09"}
+POST /api/auth/login 200 433 - 123.897 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/appointments/statistics 304 - - 6.545 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/contact/statistics 304 - - 6.993 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 7ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/users?page=1&limit=100 304 - - 7.355 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/services?page=1&limit=100 304 - - 6.861 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/appointments/statistics 304 - - 4.612 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/contact/statistics 304 - - 5.845 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/users?page=1&limit=100 304 - - 6.276 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/services?page=1&limit=100 304 - - 6.077 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/appointments/upcoming?days=7 304 - - 3.403 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:28:11"}
+GET /api/appointments/upcoming?days=7 304 - - 3.162 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:28:13"}
+GET /api/appointments?page=1&limit=10 200 1490 - 7.459 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:28:13"}
+GET /api/appointments?page=1&limit=10 304 - - 4.821 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:28:29"}
+GET /api/users?page=1&limit=10 200 1295 - 5.209 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:28:29"}
+GET /api/users?page=1&limit=10 304 - - 2.424 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:28:47"}
+GET /api/services?page=1&limit=10 200 3544 - 3.051 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:28:47"}
+GET /api/services?page=1&limit=10 304 - - 3.358 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:28:54"}
+GET /api/contact?page=1&limit=10&status=PENDING 200 662 - 6.466 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:28:54"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.948 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:29:07"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 5.754 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:29:07"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.841 ms
+١١:٢٩:٤٠ ص [tsx] change in ./src\middlewares\rateLimiter.ts Restarting...
+cprisma:info Starting a postgresql pool with 17 connections.
+[32minfo[39m: Database connected successfully {"timestamp":"2026-06-11 11:29:41"}
+[32minfo[39m: Server running on port 3000 in development mode {"timestamp":"2026-06-11 11:29:41"}
+🚀 Server ready at http://localhost:3000
+📚 API Documentation at http://localhost:3000/api-docs
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:29:56"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 108ms {"timestamp":"2026-06-11 11:29:56"}
+POST /api/auth/login 200 433 - 111.483 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 37ms {"timestamp":"2026-06-11 11:30:22"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 38.338 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:30:22"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 5.414 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:27"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 6.343 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:27"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.661 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:27"}
+GET /api/services?page=1&limit=10 304 - - 7.000 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:27"}
+GET /api/services?page=1&limit=10 304 - - 2.443 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:28"}
+GET /api/users?page=1&limit=10 304 - - 4.160 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:28"}
+GET /api/users?page=1&limit=10 304 - - 3.287 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:30:29"}
+GET /api/appointments?page=1&limit=10 304 - - 8.072 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:30:29"}
+GET /api/appointments?page=1&limit=10 304 - - 4.025 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/appointments/statistics 304 - - 7.631 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/contact/statistics 304 - - 6.737 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/users?page=1&limit=100 304 - - 6.902 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/appointments/statistics 304 - - 3.562 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/contact/statistics 304 - - 3.598 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/users?page=1&limit=100 304 - - 3.504 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 32ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/services?page=1&limit=100 304 - - 32.471 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/services?page=1&limit=100 304 - - 3.198 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/appointments/upcoming?days=7 304 - - 5.518 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:30"}
+GET /api/appointments/upcoming?days=7 304 - - 2.263 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:30:33"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 95ms {"timestamp":"2026-06-11 11:30:33"}
+POST /api/auth/login 200 433 - 95.369 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/appointments/statistics 304 - - 3.914 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/contact/statistics 304 - - 3.827 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/users?page=1&limit=100 304 - - 4.619 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/appointments/statistics 304 - - 2.791 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/contact/statistics 304 - - 3.197 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/users?page=1&limit=100 304 - - 3.824 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 30ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/services?page=1&limit=100 304 - - 30.873 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/services?page=1&limit=100 304 - - 2.638 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/appointments/upcoming?days=7 304 - - 2.650 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:30:33"}
+GET /api/appointments/upcoming?days=7 304 - - 2.038 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:33:43"}
+GET /api/users?page=1&limit=10 304 - - 3.770 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:33:43"}
+GET /api/users?page=1&limit=10 304 - - 2.748 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:44"}
+GET /api/appointments?page=1&limit=10 304 - - 3.211 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:33:44"}
+GET /api/appointments?page=1&limit=10 304 - - 3.983 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:33:47"}
+GET /api/appointments?page=1&limit=10 304 - - 4.134 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:33:47"}
+GET /api/appointments?page=1&limit=10 304 - - 3.199 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/appointments/statistics 304 - - 6.647 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/contact/statistics 304 - - 6.012 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/users?page=1&limit=100 304 - - 5.477 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/services?page=1&limit=100 304 - - 4.809 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/appointments/statistics 304 - - 4.808 ms
+[32minfo[39m: [GET] /statistics - Status: 200 - Duration: 5ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/contact/statistics 304 - - 4.942 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/users?page=1&limit=100 304 - - 4.751 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/services?page=1&limit=100 304 - - 3.177 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/appointments/upcoming?days=7 304 - - 3.361 ms
+[32minfo[39m: [GET] /upcoming - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:48"}
+GET /api/appointments/upcoming?days=7 304 - - 2.414 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:50"}
+GET /api/services?page=1&limit=10 304 - - 2.349 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:50"}
+GET /api/services?page=1&limit=10 304 - - 2.534 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:52"}
+GET /api/users?page=1&limit=10 304 - - 2.772 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:33:52"}
+GET /api/users?page=1&limit=10 304 - - 2.684 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:53"}
+GET /api/services?page=1&limit=10 304 - - 4.757 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:53"}
+GET /api/services?page=1&limit=10 304 - - 2.062 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:33:54"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 3.708 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:33:54"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.862 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:34:00"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 5.427 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:34:00"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.090 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:34:01"}
+GET /api/services?page=1&limit=10 304 - - 4.799 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:34:01"}
+GET /api/services?page=1&limit=10 304 - - 1.936 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:34:02"}
+GET /api/users?page=1&limit=10 304 - - 3.182 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:34:02"}
+GET /api/users?page=1&limit=10 304 - - 2.299 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:34:03"}
+GET /api/appointments?page=1&limit=10 304 - - 4.412 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:34:03"}
+GET /api/appointments?page=1&limit=10 304 - - 3.912 ms
+[32minfo[39m: [GET] /active - Status: 200 - Duration: 33ms {"timestamp":"2026-06-11 11:37:14"}
+GET /api/services/active 200 3489 - 36.014 ms
+[32minfo[39m: Contact form submitted: cmq98vmqr0001l979gtyfi8kx {"timestamp":"2026-06-11 11:37:39"}
+[32minfo[39m: [POST] /submit - Status: 201 - Duration: 5ms {"timestamp":"2026-06-11 11:37:39"}
+POST /api/contact/submit 201 616 - 5.375 ms
+[32minfo[39m: User logged in: admin@medical.com {"timestamp":"2026-06-11 11:37:57"}
+[32minfo[39m: [POST] /login - Status: 200 - Duration: 81ms {"timestamp":"2026-06-11 11:37:57"}
+POST /api/auth/login 200 433 - 82.053 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 35ms {"timestamp":"2026-06-11 11:37:57"}
+GET /api/contact?page=1&limit=5&status=PENDING 200 1214 - 35.995 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 38ms {"timestamp":"2026-06-11 11:43:33"}
+GET /api/users?page=1&limit=10 304 - - 39.022 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:43:33"}
+GET /api/users?page=1&limit=10 304 - - 2.589 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:43:34"}
+GET /api/services?page=1&limit=10 304 - - 3.193 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:43:34"}
+GET /api/services?page=1&limit=10 304 - - 2.004 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 4ms {"timestamp":"2026-06-11 11:43:35"}
+GET /api/contact?page=1&limit=10&status=PENDING 200 1215 - 6.490 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:43:35"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.900 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:43:37"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 3.570 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:43:37"}
+GET /api/contact?page=1&limit=10&status=PENDING 304 - - 2.329 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 3ms {"timestamp":"2026-06-11 11:43:55"}
+GET /api/services?page=1&limit=10 304 - - 3.842 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:43:55"}
+GET /api/services?page=1&limit=10 304 - - 2.618 ms
+[32minfo[39m: Service updated: cmq960696000bsro5craya1cb {"timestamp":"2026-06-11 11:44:48"}
+[32minfo[39m: [PUT] /cmq960696000bsro5craya1cb - Status: 200 - Duration: 6ms {"timestamp":"2026-06-11 11:44:48"}
+PUT /api/services/cmq960696000bsro5craya1cb 200 619 - 6.527 ms
+[32minfo[39m: [GET] / - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:44:48"}
+GET /api/services?page=1&limit=10 200 3544 - 2.035 ms
+[32minfo[39m: [GET] /active - Status: 200 - Duration: 2ms {"timestamp":"2026-06-11 11:44:52"}
+GET /api/services/active 200 3489 - 3.408 ms
+[32minfo[39m: [GET] /active - Status: 200 - Duration: 1ms {"timestamp":"2026-06-11 11:44:52"}
+GET /api/services/active 304 - - 2.444 ms
